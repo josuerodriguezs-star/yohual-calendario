@@ -212,9 +212,10 @@
    "since": "2026-10-28"
   },
   "https://gesawards.io/": {
-   "hash": "cc4b0200cb75fb37f0f2c84088cd369194be3a3b1dfa834cd7f315ca88dea9b5",
+   "hash": "782d459be977d62b34f1b2e6b0b9f253ef3212480940c1b9b1c3f34f08e3737c",
    "fechas": [
     "dec 3, 2026",
+    "dec 9, 2026",
     "january 18",
     "january 21, 2027",
     "nov 10, 2026",
@@ -238,7 +239,7 @@
     "applications are open",
     "deadline"
    ],
-   "since": "2026-11-04"
+   "since": "2026-12-02"
   },
   "https://www.wise-qatar.org/innovation/wise-prize-for-education": {
    "hash": "2073f4119cf6caac878d20f0c2e583a6499dbfa439bc6bca5a179971596107dd",
@@ -257,22 +258,24 @@
    "since": "2026-11-24"
   },
   "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": {
-   "hash": "2774ef735d42b68173ec84eecd2b19bfa807c279b79adf912121350b671a1fe3",
+   "hash": "7f3aee12073f98d70527d0462de2f3ec7100607e452fc731e9aa9a08760a1a99",
    "fechas": [
+    "1 december 2026",
     "13 january 2027",
     "15 january 2027",
     "18 december 2026",
+    "2 december 2026",
     "20 april 2027",
     "23 april 2027",
-    "27 november 2026",
     "30 november",
+    "30 november 2026",
     "5 december 2026",
     "9 september 2026"
    ],
    "estados": [
     "now open"
    ],
-   "since": "2026-11-27"
+   "since": "2026-12-02"
   },
   "https://www.unesco.org/en/prizes/ict-education": {
    "hash": "35fe0f500ad02602051c02f89f4c6a5174543b79a2deb6526aa43294050a96dc",
@@ -342,15 +345,15 @@
    "since": "2026-10-28"
   },
   "https://conecta.tec.mx/es/noticias/nacional/educacion/simulador-laboral-de-procesos-criticos-gana-tecprize-2025": {
-   "hash": "4783ddbb742e9427773b31ab3ff938b61ac75a6959dc75e5e1f50ddc84efe474",
+   "hash": "852ad31e88cc1f54e273f143f795ccdcd4ed3f46c5e80bd3f14746cfa010fd03",
    "fechas": [
+    "01 diciembre 2026",
     "01/28/2026",
     "28/01/2026",
-    "29 de enero",
-    "30 noviembre 2026"
+    "29 de enero"
    ],
    "estados": [],
-   "since": "2026-12-01"
+   "since": "2026-12-02"
   },
   "https://tecprize.tec.mx/es": {
    "hash": "e39a6bd168774056c5fccef9f73c569a084e89812b6ce247f7727fe25885e332",
@@ -426,15 +429,15 @@
   "https://content.qs.com/reimagine2025/2025_QS_Reimagine_Education_Awards_Category_Winners.pdf": 0,
   "https://qsrea.evessiocloud.com/reimagine2026/en/page/frequently-asked-questions": 0,
   "https://learnx.live/": 0,
-  "https://bettawards.com/winners-2026/": 6,
-  "https://bettawards.com/": 6,
+  "https://bettawards.com/winners-2026/": 7,
+  "https://bettawards.com/": 7,
   "https://gesawards.io/winners/2025": 0,
   "https://gesawards.io/": 0,
   "https://www.wise-qatar.org/innovation/wise-prize-for-education": 0,
-  "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": 2,
+  "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": 0,
   "https://www.unesco.org/en/prizes/ict-education": 0,
-  "https://edtechbreakthrough.com/edtech-2026-winners/": 6,
-  "https://edtechbreakthrough.com/": 6,
+  "https://edtechbreakthrough.com/edtech-2026-winners/": 7,
+  "https://edtechbreakthrough.com/": 7,
   "https://asia.bettshow.com/page/bett-asia-awards": 0,
   "https://brasil.bettshow.com/bett-blog/conheca-os-vencedores-premio-edtech-awards-bett-brasil": 0,
   "https://brasil.bettshow.com/bett-blog/bett-brasil-edtech-awards-abre-inscricoes-para-startups-que-estao-transformando-educacao": 0,
@@ -442,8 +445,8 @@
   "https://tecprize.tec.mx/es": 0,
   "https://www.uv.mx/dgdaie/la-universidad-veracruzana-destaca-en-el-premio-rie-360-a-la-innovacion-educativa/": 0,
   "https://www.rie360.mx/premio.html": 0,
-  "https://www.edtechdigest.com/2026-finalists-winners/": 6,
-  "https://www.edtechdigest.com/enter-awards/": 6,
+  "https://www.edtechdigest.com/2026-finalists-winners/": 7,
+  "https://www.edtechdigest.com/enter-awards/": 7,
   "https://www.fundaciontelefonica.com/noticias/enlighted-awards-2021/": 0
  }
 }
