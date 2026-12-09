@@ -149,21 +149,20 @@
    "since": "2026-10-28"
   },
   "https://excellenceawards.brandonhall.com/faq/": {
-   "hash": "908609df77f04b6c1d70bff8c59984b95b85e3eb1df376deda668719f58ef94a",
+   "hash": "7c6ba2b62d8a653695a38422ae627b21d2bd8a6b675438b3fcf8783445cdf474",
    "fechas": [
-    "april 10, 2026",
-    "april 20, 2026",
-    "aug. 13, 2026",
-    "august 13, 2026",
-    "december 3, 2026",
-    "january 5, 2026",
-    "september 4, 2026"
+    "april 19, 2027",
+    "april 9, 2027",
+    "aug. 12, 2027",
+    "august 12, 2027",
+    "december 2, 2027",
+    "january 4, 2027",
+    "september 10, 2027"
    ],
    "estados": [
-    "closed",
     "deadline"
    ],
-   "since": "2026-10-28"
+   "since": "2026-12-09"
   },
   "https://qsrea.evessiocloud.com/reimagine2026/en/page/frequently-asked-questions": {
    "hash": "81d5f22778d1a04e803abbe2db82c17c76c3ecae3e82e335f9764c085fa6b2ed",
@@ -258,20 +257,20 @@
    "since": "2026-11-24"
   },
   "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": {
-   "hash": "bd6084198a828b14e90173a2bc79c8931f4a9b94f0d1c4e2d6dc7124711f7f50",
+   "hash": "017490f160afdff8f3a76d9ca3f6256b627b90901855b8efafeaa3c331086074",
    "fechas": [
     "20 april 2027",
     "20 may 2027",
     "21 january 2027",
     "23 april 2027",
     "25 january 2027",
-    "7 december 2026",
+    "8 december 2026",
     "9 september 2026"
    ],
    "estados": [
     "now open"
    ],
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   "https://www.unesco.org/en/prizes/ict-education": {
    "hash": "f43d0c782f7cbeedfedc813e757a5c242dfe2798b227b90391300c5fe9149171",
@@ -339,16 +338,16 @@
    "since": "2026-10-28"
   },
   "https://conecta.tec.mx/es/noticias/nacional/educacion/simulador-laboral-de-procesos-criticos-gana-tecprize-2025": {
-   "hash": "90f32819974f82ea1e03594c8283bddfcc1a980028a00ba1c3146865dc921b9f",
+   "hash": "e5e095d102e20e384385af93d755e7f69bce8ca74da7bf5af51fabf3d6a4a9a0",
    "fechas": [
     "01/28/2026",
-    "04 diciembre 2026",
     "07 diciembre 2026",
+    "08 diciembre 2026",
     "28/01/2026",
     "29 de enero"
    ],
    "estados": [],
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   "https://tecprize.tec.mx/es": {
    "hash": "e39a6bd168774056c5fccef9f73c569a084e89812b6ce247f7727fe25885e332",
@@ -425,15 +424,15 @@
   "https://content.qs.com/reimagine2025/2025_QS_Reimagine_Education_Awards_Category_Winners.pdf": 0,
   "https://qsrea.evessiocloud.com/reimagine2026/en/page/frequently-asked-questions": 0,
   "https://learnx.live/": 0,
-  "https://bettawards.com/winners-2026/": 12,
-  "https://bettawards.com/": 12,
+  "https://bettawards.com/winners-2026/": 13,
+  "https://bettawards.com/": 13,
   "https://gesawards.io/winners/2025": 0,
   "https://gesawards.io/": 0,
   "https://www.wise-qatar.org/innovation/wise-prize-for-education": 0,
   "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": 0,
   "https://www.unesco.org/en/prizes/ict-education": 0,
-  "https://edtechbreakthrough.com/edtech-2026-winners/": 12,
-  "https://edtechbreakthrough.com/": 12,
+  "https://edtechbreakthrough.com/edtech-2026-winners/": 13,
+  "https://edtechbreakthrough.com/": 13,
   "https://asia.bettshow.com/page/bett-asia-awards": 0,
   "https://brasil.bettshow.com/bett-blog/conheca-os-vencedores-premio-edtech-awards-bett-brasil": 0,
   "https://brasil.bettshow.com/bett-blog/bett-brasil-edtech-awards-abre-inscricoes-para-startups-que-estao-transformando-educacao": 0,
@@ -441,8 +440,8 @@
   "https://tecprize.tec.mx/es": 0,
   "https://www.uv.mx/dgdaie/la-universidad-veracruzana-destaca-en-el-premio-rie-360-a-la-innovacion-educativa/": 0,
   "https://www.rie360.mx/premio.html": 0,
-  "https://www.edtechdigest.com/2026-finalists-winners/": 12,
-  "https://www.edtechdigest.com/enter-awards/": 12,
+  "https://www.edtechdigest.com/2026-finalists-winners/": 13,
+  "https://www.edtechdigest.com/enter-awards/": 13,
   "https://www.fundaciontelefonica.com/noticias/enlighted-awards-2021/": 0
  }
 }
