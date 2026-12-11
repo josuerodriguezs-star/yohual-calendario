@@ -130,11 +130,10 @@
    "since": "2026-10-28"
   },
   "https://onlinelearningconsortium.org/olc-in-the-news/2026/10/accelerate-2026-award-recipients/": {
-   "hash": "f0a6c37912bd4ccfc43e4922125c3846896121c3d7b925db4d95e23172a9584c",
+   "hash": "79f74a06d68de5b5bae91a5e35ca4d8b8e87858f421086e9d1465689b2cb2c94",
    "fechas": [
-    "april 20",
     "april 9, 2026",
-    "august 4",
+    "december 11",
     "february 12, 2026",
     "february 4, 2026",
     "november 16",
@@ -143,10 +142,9 @@
     "september 24, 2026"
    ],
    "estados": [
-    "now open",
     "registration"
    ],
-   "since": "2026-10-28"
+   "since": "2026-12-11"
   },
   "https://excellenceawards.brandonhall.com/faq/": {
    "hash": "7c6ba2b62d8a653695a38422ae627b21d2bd8a6b675438b3fcf8783445cdf474",
@@ -177,12 +175,11 @@
    "since": "2026-10-28"
   },
   "https://learnx.live/": {
-   "hash": "ba639b967608f33ebd1e9f9c9d4756bc92a58da470c550a60fe037d7552fb2d3",
+   "hash": "b97cb92a22ab63a9d4b1665bb8dc32df9621d914ef606317b726359ba379c9f4",
    "fechas": [
     "10 dec 2026",
     "2 oct",
-    "8 dec",
-    "8 dec 2026"
+    "8 dec"
    ],
    "estados": [
     "closed",
@@ -190,7 +187,7 @@
     "deadline",
     "registration"
    ],
-   "since": "2026-11-01"
+   "since": "2026-12-11"
   },
   "https://bettawards.com/winners-2026/": {
    "hash": "f759a8a40e7a62df1562e88a5609eba1a0d73b7b3e4864e2cbeb13c92444c054",
@@ -257,19 +254,20 @@
    "since": "2026-11-24"
   },
   "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": {
-   "hash": "77c2740fda9ce068cfd2173a20a8e9019ef320b373a8b75ebfc96d8962e69676",
+   "hash": "523ece58742b971e19f5f89d3b672a55f805a7b55ca7967a085311415ceae121",
    "fechas": [
+    "10 december 2026",
     "20 april 2027",
     "20 may 2027",
     "23 april 2027",
     "27 january 2027",
-    "9 december 2026",
+    "31 march 2027",
     "9 september 2026"
    ],
    "estados": [
     "now open"
    ],
-   "since": "2026-12-10"
+   "since": "2026-12-11"
   },
   "https://www.unesco.org/en/prizes/ict-education": {
    "hash": "f43d0c782f7cbeedfedc813e757a5c242dfe2798b227b90391300c5fe9149171",
@@ -337,16 +335,15 @@
    "since": "2026-10-28"
   },
   "https://conecta.tec.mx/es/noticias/nacional/educacion/simulador-laboral-de-procesos-criticos-gana-tecprize-2025": {
-   "hash": "71000cb10e420b1cdbcea3450a3eb782301fe6853bc25e79c909d7bcce1058b4",
+   "hash": "de8de7772bdf76163bd5a6ec01643a92055416c1f91d7dbfd27301f8d0abc1a0",
    "fechas": [
     "01/28/2026",
-    "08 diciembre 2026",
-    "09 diciembre 2026",
+    "10 diciembre 2026",
     "28/01/2026",
     "29 de enero"
    ],
    "estados": [],
-   "since": "2026-12-10"
+   "since": "2026-12-11"
   },
   "https://tecprize.tec.mx/es": {
    "hash": "e39a6bd168774056c5fccef9f73c569a084e89812b6ce247f7727fe25885e332",
@@ -405,7 +402,8 @@
   "m|6|2026-11": "2026-11-01",
   "r|3|2026-12-18|30": "2026-11-18",
   "m|5|2026-12": "2026-12-01",
-  "r|3|2026-12-18|14": "2026-12-04"
+  "r|3|2026-12-18|14": "2026-12-04",
+  "r|3|2026-12-18|7": "2026-12-11"
  },
  "fails": {
   "https://usdla.org/international-awards/": 0,
@@ -423,15 +421,15 @@
   "https://content.qs.com/reimagine2025/2025_QS_Reimagine_Education_Awards_Category_Winners.pdf": 0,
   "https://qsrea.evessiocloud.com/reimagine2026/en/page/frequently-asked-questions": 0,
   "https://learnx.live/": 0,
-  "https://bettawards.com/winners-2026/": 14,
-  "https://bettawards.com/": 14,
+  "https://bettawards.com/winners-2026/": 15,
+  "https://bettawards.com/": 15,
   "https://gesawards.io/winners/2025": 0,
   "https://gesawards.io/": 0,
   "https://www.wise-qatar.org/innovation/wise-prize-for-education": 0,
   "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": 0,
   "https://www.unesco.org/en/prizes/ict-education": 0,
-  "https://edtechbreakthrough.com/edtech-2026-winners/": 14,
-  "https://edtechbreakthrough.com/": 14,
+  "https://edtechbreakthrough.com/edtech-2026-winners/": 15,
+  "https://edtechbreakthrough.com/": 15,
   "https://asia.bettshow.com/page/bett-asia-awards": 0,
   "https://brasil.bettshow.com/bett-blog/conheca-os-vencedores-premio-edtech-awards-bett-brasil": 0,
   "https://brasil.bettshow.com/bett-blog/bett-brasil-edtech-awards-abre-inscricoes-para-startups-que-estao-transformando-educacao": 0,
@@ -439,8 +437,8 @@
   "https://tecprize.tec.mx/es": 0,
   "https://www.uv.mx/dgdaie/la-universidad-veracruzana-destaca-en-el-premio-rie-360-a-la-innovacion-educativa/": 0,
   "https://www.rie360.mx/premio.html": 0,
-  "https://www.edtechdigest.com/2026-finalists-winners/": 14,
-  "https://www.edtechdigest.com/enter-awards/": 14,
+  "https://www.edtechdigest.com/2026-finalists-winners/": 15,
+  "https://www.edtechdigest.com/enter-awards/": 15,
   "https://www.fundaciontelefonica.com/noticias/enlighted-awards-2021/": 0
  }
 }
