@@ -175,19 +175,15 @@
    "since": "2026-10-28"
   },
   "https://learnx.live/": {
-   "hash": "b97cb92a22ab63a9d4b1665bb8dc32df9621d914ef606317b726359ba379c9f4",
+   "hash": "68992a69f08510cba6e89b5f79efa128a1c934d4ab4c42d5b004ae851d02b9f2",
    "fechas": [
-    "10 dec 2026",
-    "2 oct",
-    "8 dec"
+    "6 may"
    ],
    "estados": [
-    "closed",
     "closing",
-    "deadline",
     "registration"
    ],
-   "since": "2026-12-11"
+   "since": "2026-12-12"
   },
   "https://bettawards.com/winners-2026/": {
    "hash": "f759a8a40e7a62df1562e88a5609eba1a0d73b7b3e4864e2cbeb13c92444c054",
@@ -254,9 +250,10 @@
    "since": "2026-11-24"
   },
   "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": {
-   "hash": "523ece58742b971e19f5f89d3b672a55f805a7b55ca7967a085311415ceae121",
+   "hash": "1e47654f63cc3c779a93a62fd65f8f9612ef294a98ada89b4006ecec8d4aa727",
    "fechas": [
-    "10 december 2026",
+    "11 december 2026",
+    "12 december 2026",
     "20 april 2027",
     "20 may 2027",
     "23 april 2027",
@@ -267,7 +264,7 @@
    "estados": [
     "now open"
    ],
-   "since": "2026-12-11"
+   "since": "2026-12-12"
   },
   "https://www.unesco.org/en/prizes/ict-education": {
    "hash": "f43d0c782f7cbeedfedc813e757a5c242dfe2798b227b90391300c5fe9149171",
@@ -335,15 +332,16 @@
    "since": "2026-10-28"
   },
   "https://conecta.tec.mx/es/noticias/nacional/educacion/simulador-laboral-de-procesos-criticos-gana-tecprize-2025": {
-   "hash": "de8de7772bdf76163bd5a6ec01643a92055416c1f91d7dbfd27301f8d0abc1a0",
+   "hash": "41b7648773648ec9e359ccf1b5170a30a25f0317083ea8639efca9d8f2aa3728",
    "fechas": [
     "01/28/2026",
     "10 diciembre 2026",
+    "11 diciembre 2026",
     "28/01/2026",
     "29 de enero"
    ],
    "estados": [],
-   "since": "2026-12-11"
+   "since": "2026-12-12"
   },
   "https://tecprize.tec.mx/es": {
    "hash": "e39a6bd168774056c5fccef9f73c569a084e89812b6ce247f7727fe25885e332",
@@ -403,7 +401,8 @@
   "r|3|2026-12-18|30": "2026-11-18",
   "m|5|2026-12": "2026-12-01",
   "r|3|2026-12-18|14": "2026-12-04",
-  "r|3|2026-12-18|7": "2026-12-11"
+  "r|3|2026-12-18|7": "2026-12-11",
+  "r|4|2027-01-11|30": "2026-12-12"
  },
  "fails": {
   "https://usdla.org/international-awards/": 0,
@@ -421,15 +420,15 @@
   "https://content.qs.com/reimagine2025/2025_QS_Reimagine_Education_Awards_Category_Winners.pdf": 0,
   "https://qsrea.evessiocloud.com/reimagine2026/en/page/frequently-asked-questions": 0,
   "https://learnx.live/": 0,
-  "https://bettawards.com/winners-2026/": 15,
-  "https://bettawards.com/": 15,
+  "https://bettawards.com/winners-2026/": 16,
+  "https://bettawards.com/": 16,
   "https://gesawards.io/winners/2025": 0,
   "https://gesawards.io/": 0,
   "https://www.wise-qatar.org/innovation/wise-prize-for-education": 0,
   "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": 0,
   "https://www.unesco.org/en/prizes/ict-education": 0,
-  "https://edtechbreakthrough.com/edtech-2026-winners/": 15,
-  "https://edtechbreakthrough.com/": 15,
+  "https://edtechbreakthrough.com/edtech-2026-winners/": 16,
+  "https://edtechbreakthrough.com/": 16,
   "https://asia.bettshow.com/page/bett-asia-awards": 0,
   "https://brasil.bettshow.com/bett-blog/conheca-os-vencedores-premio-edtech-awards-bett-brasil": 0,
   "https://brasil.bettshow.com/bett-blog/bett-brasil-edtech-awards-abre-inscricoes-para-startups-que-estao-transformando-educacao": 0,
@@ -437,8 +436,8 @@
   "https://tecprize.tec.mx/es": 0,
   "https://www.uv.mx/dgdaie/la-universidad-veracruzana-destaca-en-el-premio-rie-360-a-la-innovacion-educativa/": 0,
   "https://www.rie360.mx/premio.html": 0,
-  "https://www.edtechdigest.com/2026-finalists-winners/": 15,
-  "https://www.edtechdigest.com/enter-awards/": 15,
+  "https://www.edtechdigest.com/2026-finalists-winners/": 16,
+  "https://www.edtechdigest.com/enter-awards/": 16,
   "https://www.fundaciontelefonica.com/noticias/enlighted-awards-2021/": 0
  }
 }
