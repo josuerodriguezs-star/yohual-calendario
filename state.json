@@ -47,13 +47,13 @@
    "since": "2026-10-28"
   },
   "https://codieawards.com/": {
-   "hash": "9a17bd2f632b3f19b3ed774e1ef0356888a9d9128fc1a5a46bcc2af1f9f9ce54",
+   "hash": "6fb80d1d4dc9a37791d95909e0589b31216ba3df6ba27b5922cf15ef7e38011f",
    "fechas": [
     "apr 2",
     "apr 26",
-    "dec 16",
-    "dec 4",
-    "december 16 2027",
+    "aug 11",
+    "aug 2",
+    "august 2",
     "feb 5",
     "feb 6",
     "jan 11",
@@ -66,18 +66,16 @@
     "mar 5",
     "mar 6",
     "may 28",
-    "nov 23",
-    "nov 9",
-    "oct 10",
-    "oct 9",
-    "sep 1",
-    "sep 9",
-    "september 1"
+    "nov 17",
+    "nov 8",
+    "oct 4",
+    "sep 3",
+    "sep 4"
    ],
    "estados": [
     "deadline"
    ],
-   "since": "2026-11-11"
+   "since": "2026-12-16"
   },
   "https://www.ielassoc.org/about-the-iela-awards": {
    "hash": "43c69d119670d394c8bc14230aa690860bed1b3b38bf1673707fd222cd68d8c6",
@@ -329,15 +327,15 @@
    "since": "2026-10-28"
   },
   "https://conecta.tec.mx/es/noticias/nacional/educacion/simulador-laboral-de-procesos-criticos-gana-tecprize-2025": {
-   "hash": "7c6f00128650a7d16df39cc393284439b5f2a32719edf9cb2c5ce66186f676fc",
+   "hash": "24f77d743e3c289c0e42e3528483daf0e11d423db3680b085b694edc2cc75008",
    "fechas": [
     "01/28/2026",
-    "14 diciembre 2026",
+    "15 diciembre 2026",
     "28/01/2026",
     "29 de enero"
    ],
    "estados": [],
-   "since": "2026-12-15"
+   "since": "2026-12-16"
   },
   "https://tecprize.tec.mx/es": {
    "hash": "e39a6bd168774056c5fccef9f73c569a084e89812b6ce247f7727fe25885e332",
@@ -416,15 +414,15 @@
   "https://content.qs.com/reimagine2025/2025_QS_Reimagine_Education_Awards_Category_Winners.pdf": 0,
   "https://qsrea.evessiocloud.com/reimagine2026/en/page/frequently-asked-questions": 0,
   "https://learnx.live/": 0,
-  "https://bettawards.com/winners-2026/": 1,
-  "https://bettawards.com/": 1,
+  "https://bettawards.com/winners-2026/": 0,
+  "https://bettawards.com/": 0,
   "https://gesawards.io/winners/2025": 0,
   "https://gesawards.io/": 0,
   "https://www.wise-qatar.org/innovation/wise-prize-for-education": 0,
-  "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": 0,
-  "https://www.unesco.org/en/prizes/ict-education": 0,
-  "https://edtechbreakthrough.com/edtech-2026-winners/": 1,
-  "https://edtechbreakthrough.com/": 1,
+  "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": 1,
+  "https://www.unesco.org/en/prizes/ict-education": 1,
+  "https://edtechbreakthrough.com/edtech-2026-winners/": 0,
+  "https://edtechbreakthrough.com/": 0,
   "https://asia.bettshow.com/page/bett-asia-awards": 0,
   "https://brasil.bettshow.com/bett-blog/conheca-os-vencedores-premio-edtech-awards-bett-brasil": 0,
   "https://brasil.bettshow.com/bett-blog/bett-brasil-edtech-awards-abre-inscricoes-para-startups-que-estao-transformando-educacao": 0,
@@ -432,8 +430,8 @@
   "https://tecprize.tec.mx/es": 0,
   "https://www.uv.mx/dgdaie/la-universidad-veracruzana-destaca-en-el-premio-rie-360-a-la-innovacion-educativa/": 0,
   "https://www.rie360.mx/premio.html": 0,
-  "https://www.edtechdigest.com/2026-finalists-winners/": 1,
-  "https://www.edtechdigest.com/enter-awards/": 1,
+  "https://www.edtechdigest.com/2026-finalists-winners/": 0,
+  "https://www.edtechdigest.com/enter-awards/": 0,
   "https://www.fundaciontelefonica.com/noticias/enlighted-awards-2021/": 0
  }
 }
