@@ -327,16 +327,16 @@
    "since": "2026-10-28"
   },
   "https://conecta.tec.mx/es/noticias/nacional/educacion/simulador-laboral-de-procesos-criticos-gana-tecprize-2025": {
-   "hash": "ee7d4d5121557bdaec6f31e40d10b1d031bd5704ef941df76b180998a37490e6",
+   "hash": "c8f8900567b3c7a7fb02fa02c113923260893d047cf447126b0092c337b2244f",
    "fechas": [
     "01/28/2026",
-    "15 diciembre 2026",
     "16 diciembre 2026",
+    "17 diciembre 2026",
     "28/01/2026",
     "29 de enero"
    ],
    "estados": [],
-   "since": "2026-12-16"
+   "since": "2026-12-18"
   },
   "https://tecprize.tec.mx/es": {
    "hash": "e39a6bd168774056c5fccef9f73c569a084e89812b6ce247f7727fe25885e332",
@@ -398,7 +398,8 @@
   "r|3|2026-12-18|14": "2026-12-04",
   "r|3|2026-12-18|7": "2026-12-11",
   "r|4|2027-01-11|30": "2026-12-12",
-  "r|3|2026-12-18|1": "2026-12-17"
+  "r|3|2026-12-18|1": "2026-12-17",
+  "r|3|2026-12-18|0": "2026-12-18"
  },
  "fails": {
   "https://usdla.org/international-awards/": 0,
@@ -416,15 +417,15 @@
   "https://content.qs.com/reimagine2025/2025_QS_Reimagine_Education_Awards_Category_Winners.pdf": 0,
   "https://qsrea.evessiocloud.com/reimagine2026/en/page/frequently-asked-questions": 0,
   "https://learnx.live/": 0,
-  "https://bettawards.com/winners-2026/": 2,
-  "https://bettawards.com/": 2,
+  "https://bettawards.com/winners-2026/": 0,
+  "https://bettawards.com/": 0,
   "https://gesawards.io/winners/2025": 0,
   "https://gesawards.io/": 0,
   "https://www.wise-qatar.org/innovation/wise-prize-for-education": 0,
-  "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": 0,
-  "https://www.unesco.org/en/prizes/ict-education": 0,
-  "https://edtechbreakthrough.com/edtech-2026-winners/": 2,
-  "https://edtechbreakthrough.com/": 2,
+  "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": 1,
+  "https://www.unesco.org/en/prizes/ict-education": 1,
+  "https://edtechbreakthrough.com/edtech-2026-winners/": 0,
+  "https://edtechbreakthrough.com/": 0,
   "https://asia.bettshow.com/page/bett-asia-awards": 0,
   "https://brasil.bettshow.com/bett-blog/conheca-os-vencedores-premio-edtech-awards-bett-brasil": 0,
   "https://brasil.bettshow.com/bett-blog/bett-brasil-edtech-awards-abre-inscricoes-para-startups-que-estao-transformando-educacao": 0,
@@ -432,8 +433,8 @@
   "https://tecprize.tec.mx/es": 0,
   "https://www.uv.mx/dgdaie/la-universidad-veracruzana-destaca-en-el-premio-rie-360-a-la-innovacion-educativa/": 0,
   "https://www.rie360.mx/premio.html": 0,
-  "https://www.edtechdigest.com/2026-finalists-winners/": 2,
-  "https://www.edtechdigest.com/enter-awards/": 2,
+  "https://www.edtechdigest.com/2026-finalists-winners/": 0,
+  "https://www.edtechdigest.com/enter-awards/": 0,
   "https://www.fundaciontelefonica.com/noticias/enlighted-awards-2021/": 0
  }
 }
