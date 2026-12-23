@@ -881,6 +881,113 @@ TRIGGER:-P0DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:24-0-2027-03-01@calendario.yohual.com
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Premio Iberoamericano OEI · Cierre
+DESCRIPTION:Cierre de postulaciones\nhttps://oei.int/oficinas/secretaria-g
+ eneral/noticias/se-abre-la-convocatoria-del-v-premio-iberoamericano-de-in
+ novacion-educativa-de-la-oei/
+URL:https://oei.int/oficinas/secretaria-general/noticias/se-abre-la-convoc
+ atoria-del-v-premio-iberoamericano-de-innovacion-educativa-de-la-oei/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Premio Iberoamericano OEI: cierre en 14 día(s)
+TRIGGER:-P13DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Premio Iberoamericano OEI: cierre en 7 día(s)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Premio Iberoamericano OEI: cierre en 1 día(s)
+TRIGGER:-P0DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:24-1-2027-06@calendario.yohual.com
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:≈ Premio Iberoamericano OEI · Premiación
+DESCRIPTION:Premiación en Madrid (día por confirmar)\nhttps://oei.int/ofic
+ inas/secretaria-general/noticias/se-abre-la-convocatoria-del-v-premio-ibe
+ roamericano-de-innovacion-educativa-de-la-oei/
+URL:https://oei.int/oficinas/secretaria-general/noticias/se-abre-la-convoc
+ atoria-del-v-premio-iberoamericano-de-innovacion-educativa-de-la-oei/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:25-0-2027-04-01@calendario.yohual.com
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:WCET WOW Award · Apertura
+DESCRIPTION:Apertura de nominaciones\nhttps://wcet.wiche.edu/for-members/a
+ wards/wcet-outstanding-work-wow-award/
+URL:https://wcet.wiche.edu/for-members/awards/wcet-outstanding-work-wow-aw
+ ard/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WCET WOW Award: apertura en 14 día(s)
+TRIGGER:-P13DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WCET WOW Award: apertura en 7 día(s)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WCET WOW Award: apertura en 1 día(s)
+TRIGGER:-P0DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25-1-2027-05-07@calendario.yohual.com
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:WCET WOW Award · Cierre
+DESCRIPTION:Cierre de nominaciones\nhttps://wcet.wiche.edu/for-members/awa
+ rds/wcet-outstanding-work-wow-award/
+URL:https://wcet.wiche.edu/for-members/awards/wcet-outstanding-work-wow-aw
+ ard/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WCET WOW Award: cierre en 14 día(s)
+TRIGGER:-P13DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WCET WOW Award: cierre en 7 día(s)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WCET WOW Award: cierre en 1 día(s)
+TRIGGER:-P0DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25-2-2027-06-18@calendario.yohual.com
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:WCET WOW Award · Resultados
+DESCRIPTION:Aviso a nominados\nhttps://wcet.wiche.edu/for-members/awards/w
+ cet-outstanding-work-wow-award/
+URL:https://wcet.wiche.edu/for-members/awards/wcet-outstanding-work-wow-aw
+ ard/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:revision-mensual@calendario.yohual.com
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261101
