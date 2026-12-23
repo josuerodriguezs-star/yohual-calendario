@@ -203,6 +203,11 @@ button.mday.sel{outline:2px solid var(--star);outline-offset:1px}
 <p>Cada tarjeta resume lo esencial. Toca una para ver sus fechas importantes, características y la convocatoria oficial.</p>
 <p class="soon" id="soon" hidden></p><div id="alertas" class="al-bar"></div><div class="stamp" id="stamp">Cargando…</div></header>
 <main class="wrap">
+<section class="explica" id="explica"><h2>Cómo usar este calendario</h2>
+<p>Reúne premiaciones de educación y tecnología a las que puedes postular un proyecto. No es una lista oficial: confirma fechas y bases con quien organiza.</p>
+<ul><li>Círculo: abre la convocatoria · Cuadro: cierra · Anillo: resultados o premiación</li>
+<li>Toca un día marcado para ver qué ocurre</li>
+<li>Toca una tarjeta y usa «Ver convocatoria» para leerla aquí antes de postular</li></ul></section>
 <div class="tools"><input id="search" type="search" placeholder="Buscar premio, país o tema…" aria-label="Buscar premios"><div class="chips" id="chips" role="group" aria-label="Filtrar por estado"></div></div>
 <p class="notice" id="caption" aria-live="polite"></p>
 <section id="months" class="months" aria-label="Calendario de los próximos meses"></section>
@@ -629,4 +634,8 @@ function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;if(!paused&&
 addEventListener('resize',()=>{W=innerWidth;H=innerHeight;sizeCanvas();dirty=true});addEventListener('pointermove',e=>{if(e.pointerType==='touch'||reduce)return;pxT=(e.clientX/W-.5)*2;pyT=(e.clientY/H-.5)*2},{passive:true});sizeCanvas();requestAnimationFrame(frame);
 const observer=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('seen')}),{threshold:.15});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('modal').hidden=true});
-})();</script></body></html>
+})();</script><link rel="stylesheet" href="tema.css">
+<script src="ficha.js"></script>
+<script src="resultados.js"></script>
+<script src="https://eventos.yohual.com/pie.js" data-nota="Sitio no oficial. Confirma fechas y bases con quien organiza." defer></script>
+</body></html>

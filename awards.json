@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-10-27",
+  "updated": "2026-12-23",
   "note": "Edita este archivo para actualizar el calendario. Tras verificar un premio, cambia su campo verified.",
   "schema": "events[].end = fin de rango · events[].span = mostrar apertura→cierre como un bloque · categories[] y highlights[] opcionales"
  },
@@ -49,7 +49,7 @@
    ],
    "id": 1,
    "color": "#2458c4",
-   "verified": "2026-10-27",
+   "verified": "2026-12-23",
    "categories": [],
    "highlights": []
   },
@@ -84,7 +84,7 @@
    ],
    "id": 2,
    "color": "#a53663",
-   "verified": "2026-10-27",
+   "verified": "2026-12-23",
    "categories": [],
    "highlights": []
   },
@@ -123,7 +123,7 @@
    ],
    "id": 3,
    "color": "#097c69",
-   "verified": "2026-10-27",
+   "verified": "2026-12-23",
    "categories": [],
    "highlights": []
   },
@@ -177,7 +177,7 @@
    ],
    "id": 4,
    "color": "#7d45b5",
-   "verified": "2026-10-27",
+   "verified": "2026-12-23",
    "categories": [],
    "highlights": []
   },
@@ -189,29 +189,44 @@
    "prize": "Gold, Silver y Bronze en Academic y Business.",
    "winners": "Variable por categoría y división.",
    "publication": "Proyectos, instituciones y representantes; no necesariamente cursos completos.",
-   "url": "https://www.ielassoc.org/about-the-iela-awards",
-   "linkLabel": "Aperturas anunciadas 2027",
-   "status": "Próxima apertura",
+   "url": "https://www.ielassoc.org/submission-process-and-deadlines",
+   "linkLabel": "Fechas oficiales",
+   "status": "Abierta",
    "events": [
-    {
-     "date": "2026-12",
-     "label": "Apertura Business · día pendiente",
-     "kind": "Apertura"
-    },
-    {
-     "date": "2027-03",
-     "label": "Apertura Academic · día pendiente",
-     "kind": "Apertura"
-    },
     {
      "date": "2026-10-01",
      "label": "Antecedente: entrega Academic 2026",
      "kind": "Histórico"
+    },
+    {
+     "date": "2027-03-15",
+     "label": "Cierre Business",
+     "kind": "Cierre"
+    },
+    {
+     "date": "2027-06",
+     "label": "Ganadores Business",
+     "kind": "Resultados"
+    },
+    {
+     "date": "2027-03-31",
+     "label": "Apertura Academic",
+     "kind": "Apertura"
+    },
+    {
+     "date": "2027-06-21",
+     "label": "Cierre Academic",
+     "kind": "Cierre"
+    },
+    {
+     "date": "2027-09",
+     "label": "Ganadores Academic",
+     "kind": "Resultados"
     }
    ],
    "id": 5,
    "color": "#ad5609",
-   "verified": "2026-10-27",
+   "verified": "2026-12-23",
    "categories": [
     "División Academic",
     "División Business"
@@ -289,8 +304,8 @@
    "prize": "Diploma y sello digital. Apoyo de gastos para experiencias seleccionadas, según organización.",
    "winners": "Hasta 10 ganadoras entre 35 seleccionadas; categorías pueden quedar desiertas.",
    "publication": "Reseñas y presentaciones; memorias completas no confirmadas.",
-   "url": "https://www.ifema.es/simo-educacion/noticias/35-experiencias-finalistas-xiv-premios-innovacion-educativa",
-   "linkLabel": "Selección publicada 2026; convocatoria cerrada",
+   "url": "https://www.ifema.es/simo-educacion/noticias/ganadores-de-los-xiv-premios-innovacion-educativa-experiencias-docentes-innovadoras",
+   "linkLabel": "Ganadores 2026",
    "status": "Cerrada",
    "events": [
     {
@@ -302,7 +317,7 @@
    ],
    "id": 8,
    "color": "#16718f",
-   "verified": "2026-10-27",
+   "verified": "2026-12-23",
    "categories": [],
    "highlights": []
   },
@@ -374,8 +389,8 @@
    "prize": "USD 25,000 en efectivo (Global Education); USD 25,000 en créditos de nube (Global EdTech), según FAQ 2026. Oro, plata y bronce en otras distinciones.",
    "winners": "2 globales y múltiples reconocimientos por categoría y región.",
    "publication": "Listados, proyectos e instituciones; difusión de casos.",
-   "url": "https://content.qs.com/reimagine2025/2025_QS_Reimagine_Education_Awards_Category_Winners.pdf",
-   "linkLabel": "Últimos ganadores completos: 2025",
+   "url": "https://www.qs.com/insights/qs-reimagine-education-awards-2026-winners",
+   "linkLabel": "Ganadores globales 2026",
    "status": "Cerrada",
    "events": [
     {
@@ -392,7 +407,7 @@
    ],
    "id": 11,
    "color": "#a64387",
-   "verified": "2026-10-27",
+   "verified": "2026-12-23",
    "categories": [],
    "highlights": []
   },

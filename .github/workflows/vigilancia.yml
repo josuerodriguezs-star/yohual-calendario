@@ -20,9 +20,15 @@ jobs:
         run: node scripts/vigilancia.mjs
       - name: Regenerar calendario.ics
         run: node scripts/build-ics.mjs
+      - name: Capturas de las convocatorias
+        continue-on-error: true
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+          node scripts/capturas.mjs
       - name: Guardar estado
         run: |
           git config user.name "calendario-bot"
           git config user.email "bot@yohual.com"
-          git add state.json calendario.ics
+          git add state.json calendario.ics $(ls -d capturas capturas.json 2>/dev/null)
           git diff --cached --quiet || (git commit -m "Vigilancia: actualizar estado" && git push)
