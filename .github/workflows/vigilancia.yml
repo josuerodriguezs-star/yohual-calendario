@@ -18,6 +18,14 @@ jobs:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           ALERT_TO: ${{ secrets.ALERT_TO }}
         run: node scripts/vigilancia.mjs
+      - name: Buscar convocatorias nuevas
+        continue-on-error: true
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+          ALERTAS_RSS: ${{ secrets.ALERTAS_RSS }}
+          FORZAR: ${{ github.event_name == 'workflow_dispatch' }}
+        run: node scripts/buscar.mjs
       - name: Regenerar calendario.ics
         run: node scripts/build-ics.mjs
       - name: Capturas de las convocatorias

@@ -772,6 +772,69 @@
    "verified": "2026-10-27",
    "categories": [],
    "highlights": []
+  },
+  {
+   "name": "Premio Iberoamericano OEI",
+   "region": "Iberoamérica",
+   "frequency": "Anual",
+   "color": "#1f6f8b",
+   "status": "Abierta",
+   "focus": "Experiencias de innovación en centros educativos, bibliotecas escolares y formación técnico-profesional",
+   "prize": "Por categoría: 6,000 € al primer lugar y 2,000 € al segundo.",
+   "winners": "Dos por categoría y posibles menciones.",
+   "publication": "",
+   "url": "https://oei.int/oficinas/secretaria-general/noticias/se-abre-la-convocatoria-del-v-premio-iberoamericano-de-innovacion-educativa-de-la-oei/",
+   "linkLabel": "Convocatoria 2027",
+   "events": [
+    {
+     "date": "2027-03-01",
+     "label": "Cierre de postulaciones",
+     "kind": "Cierre"
+    },
+    {
+     "date": "2027-06",
+     "label": "Premiación en Madrid",
+     "kind": "Premiación"
+    }
+   ],
+   "id": 24,
+   "verified": "2026-12-23",
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "name": "WCET WOW Award",
+   "region": "Estados Unidos · solo miembros WCET",
+   "frequency": "Anual",
+   "color": "#5b6b2f",
+   "status": "Próxima apertura",
+   "focus": "Innovación en aprendizaje digital. Solo instituciones miembro de WCET.",
+   "prize": "Reconocimiento WOW.",
+   "winners": "",
+   "publication": "",
+   "url": "https://wcet.wiche.edu/for-members/awards/wcet-outstanding-work-wow-award/",
+   "linkLabel": "Bases",
+   "events": [
+    {
+     "date": "2027-04-01",
+     "label": "Apertura de nominaciones",
+     "kind": "Apertura"
+    },
+    {
+     "date": "2027-05-07",
+     "label": "Cierre de nominaciones",
+     "kind": "Cierre"
+    },
+    {
+     "date": "2027-06-18",
+     "label": "Aviso a nominados",
+     "kind": "Resultados"
+    }
+   ],
+   "id": 25,
+   "verified": "2026-12-23",
+   "categories": [],
+   "highlights": []
   }
  ]
 }
