@@ -54,7 +54,7 @@ export function extraerSenales(html) {
   const txt = html.replace(/<(script|style|noscript|svg)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
   const norm = s => s.toLowerCase().replace(/\s+/g, ' ').trim();
-  const fechas = [...new Set((txt.match(RE_FECHA) || []).map(norm))].sort();
+  const fechas = [...new Set((txt.match(RE_FECHA) || []).map(norm))].filter(f => f.replace(/ de /g, ' ') !== new Date().toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Mexico_City' }).replace(/ de /g, ' ')).sort();
   const estados = [...new Set((txt.match(RE_ESTADO) || []).map(norm))].sort();
   return { fechas, estados };
 }
