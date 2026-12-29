@@ -249,22 +249,21 @@
    "since": "2026-11-24"
   },
   "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": {
-   "hash": "1e6d7e6b7814fcaa3d8d8dc94b226e00dbf7b97a2e6c5a0ee5a064adf1873e09",
+   "hash": "df15a0c16c27cc71df657de0a74eb12f4ae75949aef9403229930d79362314c8",
    "fechas": [
     "20 april 2027",
     "20 may 2027",
     "23 april 2027",
-    "23 december 2026",
-    "24 december 2026",
     "27 january 2027",
     "28 december 2026",
+    "29 december 2026",
     "31 march 2027",
     "9 september 2026"
    ],
    "estados": [
     "now open"
    ],
-   "since": "2026-12-28"
+   "since": "2026-12-29"
   },
   "https://www.unesco.org/en/prizes/ict-education": {
    "hash": "f43d0c782f7cbeedfedc813e757a5c242dfe2798b227b90391300c5fe9149171",
@@ -332,17 +331,18 @@
    "since": "2026-10-28"
   },
   "https://conecta.tec.mx/es/noticias/nacional/educacion/simulador-laboral-de-procesos-criticos-gana-tecprize-2025": {
-   "hash": "166adfb5e22fc0b6bd500a7ec3310d55958ccb29337831b73c517a35962b4e5d",
+   "hash": "5c746ffe36bb9198903a20caae2c0ccbc21bc509f3fdd58d1d656733e8f87e37",
    "fechas": [
     "01/28/2026",
     "22 diciembre 2026",
     "23 diciembre 2026",
     "24 diciembre 2026",
+    "28 diciembre 2026",
     "28/01/2026",
     "29 de enero"
    ],
    "estados": [],
-   "since": "2026-12-25"
+   "since": "2026-12-29"
   },
   "https://tecprize.tec.mx/es": {
    "hash": "e39a6bd168774056c5fccef9f73c569a084e89812b6ce247f7727fe25885e332",
@@ -433,10 +433,13 @@
    "since": "2026-12-23"
   },
   "https://oei.int/oficinas/secretaria-general/noticias/se-abre-la-convocatoria-del-v-premio-iberoamericano-de-innovacion-educativa-de-la-oei/": {
-   "hash": "e38b83865be10450eb5612b774d3c3efabcd0d64be7b2b8b9b5d6a03be0bfb81",
+   "hash": "90a1cd385935cc457321cc59c4e37327f699ffc6accb69e751b65175fadb7f6c",
    "fechas": [
     "1 de marzo de 2027",
+    "13 jul. 2022",
     "16 jul. 2026",
+    "16 nov. 2023",
+    "17 nov. 2025",
     "19 nov. 2026",
     "27 de noviembre",
     "27 de noviembre de 2026",
@@ -446,14 +449,12 @@
     "3 nov. 2026",
     "30 nov. 2026",
     "6 oct. 2026",
-    "7 sep. 2017",
-    "8 oct. 2021",
     "8 oct. 2026"
    ],
    "estados": [
     "abierta"
    ],
-   "since": "2026-12-28"
+   "since": "2026-12-29"
   },
   "https://wcet.wiche.edu/for-members/awards/wcet-outstanding-work-wow-award/": {
    "hash": "b2b22d34ce227186ca2c11ddf1a3d988680bb9c99348e9a7d20a9272c4b04fcb",
@@ -530,15 +531,15 @@
   "https://content.qs.com/reimagine2025/2025_QS_Reimagine_Education_Awards_Category_Winners.pdf": 0,
   "https://qsrea.evessiocloud.com/reimagine2026/en/page/frequently-asked-questions": 0,
   "https://learnx.live/": 0,
-  "https://bettawards.com/winners-2026/": 13,
-  "https://bettawards.com/": 13,
+  "https://bettawards.com/winners-2026/": 14,
+  "https://bettawards.com/": 14,
   "https://gesawards.io/winners/2025": 0,
   "https://gesawards.io/": 0,
   "https://www.wise-qatar.org/innovation/wise-prize-for-education": 0,
   "https://www.unesco.org/en/articles/unesco-ict-prize-awards-dynamic-projects-promoting-creativity-and-critical-thinking-finland-and": 0,
   "https://www.unesco.org/en/prizes/ict-education": 0,
-  "https://edtechbreakthrough.com/edtech-2026-winners/": 13,
-  "https://edtechbreakthrough.com/": 13,
+  "https://edtechbreakthrough.com/edtech-2026-winners/": 14,
+  "https://edtechbreakthrough.com/": 14,
   "https://asia.bettshow.com/page/bett-asia-awards": 0,
   "https://brasil.bettshow.com/bett-blog/conheca-os-vencedores-premio-edtech-awards-bett-brasil": 0,
   "https://brasil.bettshow.com/bett-blog/bett-brasil-edtech-awards-abre-inscricoes-para-startups-que-estao-transformando-educacao": 0,
@@ -546,8 +547,8 @@
   "https://tecprize.tec.mx/es": 0,
   "https://www.uv.mx/dgdaie/la-universidad-veracruzana-destaca-en-el-premio-rie-360-a-la-innovacion-educativa/": 0,
   "https://www.rie360.mx/premio.html": 0,
-  "https://www.edtechdigest.com/2026-finalists-winners/": 13,
-  "https://www.edtechdigest.com/enter-awards/": 13,
+  "https://www.edtechdigest.com/2026-finalists-winners/": 14,
+  "https://www.edtechdigest.com/enter-awards/": 14,
   "https://www.fundaciontelefonica.com/noticias/enlighted-awards-2021/": 0,
   "https://www.ielassoc.org/submission-process-and-deadlines": 0,
   "https://www.ifema.es/simo-educacion/noticias/ganadores-de-los-xiv-premios-innovacion-educativa-experiencias-docentes-innovadoras": 0,
